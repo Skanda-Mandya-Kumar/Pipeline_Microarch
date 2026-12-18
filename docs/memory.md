@@ -1,0 +1,3 @@
+# Memory hierarchy
+Both engines use separate 16 KiB L1 instruction/data tag caches and a unified 256 KiB L2 tag cache. L1 hits cost one cycle, L1 misses plus L2 hits cost eleven cycles, and misses at both levels cost 101 cycles. OoO fetch currently bypasses instruction timing. Cache allocation is immediate at request time; data resides in sparse architectural memory. These are simplified timing assumptions, not a write-back cache implementation.
+The ROB acts as a conservative load/store ordering window. A load waits for older incomplete stores, then forwards the youngest matching word. Stores update memory only at retirement. Standalone MSHR and stride candidate modules are not integrated.
