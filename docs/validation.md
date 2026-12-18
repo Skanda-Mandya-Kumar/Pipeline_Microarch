@@ -1,0 +1,2 @@
+# Validation
+Run CTest after building. Directed tests compare architectural state across widths 1,2,4,8, including wrong-path stores. Seeded random straight-line programs exercise arithmetic and aligned memory dependencies. Component tests cover target buffers, functional unit contention, cache timing, MSHR coalescing and prefetch candidates. These tests do not establish full ISA compliance or cycle accuracy. Compare only equivalent timing configurations; OoO instruction fetch is currently untimed.
